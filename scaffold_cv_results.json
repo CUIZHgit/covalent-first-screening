@@ -1,0 +1,14 @@
+{
+  "method": "Bemis-Murcko scaffold-separated GroupKFold",
+  "n_folds": 5,
+  "fold_aucs": [
+    0.9783,
+    0.9776,
+    0.9839,
+    0.9852,
+    0.9869
+  ],
+  "mean_auc": 0.9824,
+  "std_auc": 0.0038,
+  "note": "AUC decreases relative to random stratified CV are expected and quantify analogue leakage present in the unsplit estimate. Single-class folds report nan and are excluded from the mean."
+}

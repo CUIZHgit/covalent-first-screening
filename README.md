@@ -32,3 +32,7 @@ lead_score = P(active)^0.40 x QED^0.25 x SizeTerm^0.15 x Novelty^0.10 x WarheadQ
 ```
 
 A geometric mean of five normalized axes (details in `screening_pipeline.py` CONFIG block; all hyperparameters and the global seed are explicit). Tune weights and `--threshold` freely for your own campaign.
+
+## Reference
+
+Zhao Cui, et al. *Covalent inhibition of UCHL5 by Carabrone boosts immunoproteasome activity and sensitizes lung cancer to PD-1 blockade therapy.* Journal of Translational Internal Medicine (under revision).
